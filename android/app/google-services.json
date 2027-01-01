@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "589347248987",
+    "project_id": "greenpulse-90f57",
+    "storage_bucket": "greenpulse-90f57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589347248987:android:fab938426004bc89f0587e",
+        "android_client_info": {
+          "package_name": "com.cscorner.greenpulse.greenpulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPVNyVkHxkrhuLB_jJRXMVs35SVouIvr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

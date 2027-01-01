@@ -1,0 +1,35 @@
+{
+    "name": "greenpulse",
+    "short_name": "greenpulse",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "The Smart Gardening System is an IoT-based intelligent gardening and automatic irrigation solution designed to monitor plant environmental conditions and control water supply efficiently. The system uses an ESP32 microcontroller integrated with soil moisture, temperature, humidity, and light intensity sensors to continuously collect real-time environmental data.  A Flutter-based Android mobile application is developed to communicate with the ESP32 through Bluetooth and Wi-Fi connectivity. The application allows users to monitor live sensor readings, check device connection status, manage plants, configure watering schedules, and remotely control the water pump.  The system provides automatic and manual irrigation modes. In automatic mode, the ESP32 continuously monitors soil moisture levels and automatically activates or deactivates the water pump based on predefined moisture thresholds. In manual mode, users can control the pump directly through the mobile application.  The application also provides a real-time dashboard, graphical sensor monitoring, irrigation status, notifications, and watering history. Cloud integration can be used for remote monitoring and data storage.  This project aims to reduce water wastage, minimize manual gardening activities, improve plant care, and provide an affordable, smart and efficient gardening solution.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
